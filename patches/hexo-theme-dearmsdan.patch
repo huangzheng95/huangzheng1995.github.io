@@ -1,0 +1,87 @@
+diff --git a/_config.yml b/_config.yml
+index 3bd7481..9c19981 100644
+--- a/_config.yml
++++ b/_config.yml
+@@ -171,20 +171,11 @@ dearHeadlogo: /logo.png # 遮罩 logo
+ # 社交按钮配置
+ socialbtn:
+   GitHub:
+-    - https://github.com/ZHD99/
++    - https://github.com/huangzheng95
+     - icon-git
+   email:
+-    - mailto:dearmsdan@outlook.com
++    - mailto:huangzheng1995@foxmail.com
+     - icon-youxiang
+-  netease:
+-    - https://music.163.com/
+-    - icon-netease
+-  qq:
+-    - https://wpa.qq.com/msgrd?v=3&uin=2646405301&site=qq&menu=yes
+-    - icon-qq
+-  weibo:
+-    - https://weibo.com/
+-    - icon-weibo
+ 
+ 
+ 
+@@ -225,28 +216,7 @@ sides:
+ # 可自定义一级或者二级目录，按照以下规则添加
+ # cataTarget跳转方式，在当前页跳转 或 重新打开一页，可参看HTML a标签，target属性
+ cataTarget: _self # 当前 _self 重新打开_blank 
+-Catalog:
+-  自定义目录1:
+-    没想好1: 
+-      - https://www.baidu.com/
+-    email:
+-      - mailto:dearmsdan@outlook.com
+-    没想好3:
+-      - /about3.html
+-  没想好目录2:
+-    地址1: 
+-      - /about3.html
+-    地址2:
+-      - /about2.html
+-    地址3:
+-      - /about1.html
+-  没想好目录3:
+-    没想好1: 
+-      - /about3.html
+-    没想好2:
+-      - /about2.html
+-    没想好3:
+-      - /about1.html
++Catalog: {}
+ 	
+ 	
+ 
+@@ -288,7 +258,7 @@ footer:
+   # text 和 beian 信息都可以删除或者修改
+   text: ""
+   
+-  beian: "<a style='color:#939393;' href='http://hn.beian.miit.gov.cn/' target='_blank'> <img width='16px' src='https://img.alicdn.com/tfs/TB1..50QpXXXXX7XpXXXXXXXXXX-40-40.png' />湘ICP备20001824号 </a>·<a target='_blank' href='http://www.beian.gov.cn/portal/registerSystemInfo' style='display:inline-block;text-decoration:none;height:20px;line-height:20px;'><p style='height:20px;line-height:20px;margin: 0px 0px 0px 5px; color:#939393;'>湘公网安备 43010302001049号</p></a>"
++  beian: ""
+ 
+ # footer 页jio的时间
+ # 时间年月日，注意月份是0-11 !!
+@@ -310,8 +280,8 @@ footer:
+ copyright:
+   author: 本文作者
+   permalink: 本文链接
+-  author_: '德阿姆斯丹 · 迪尔斯'  # 默认作者
+-  permalink_: https://www.dearmsdan.com/ # 可不填, 自动设置为您的 config(site) 设置
++  author_: '黄先生'  # 默认作者
++  permalink_: '' # 可不填, 自动设置为您的 config(site) 设置
+ 
+ 
+ # ---------------------------------------------------------------
+diff --git a/source/js/welcome.js b/source/js/welcome.js
+index eeee2f8..983be56 100644
+--- a/source/js/welcome.js
++++ b/source/js/welcome.js
+@@ -1,4 +1,4 @@
+-const logger = require('hexo-log')();
++const logger = require('hexo-log').logger();
+ 
+ Function.prototype.getMultiLine = function () {
+ 		var lines = new String(this);

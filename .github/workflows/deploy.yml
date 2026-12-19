@@ -34,7 +34,7 @@ jobs:
       - name: Apply theme patch (hexo-log v3 compatibility)
         run: |
           cd themes/dearmsdan
-          git apply --3way ../../patches/hexo-theme-dearmsdan-hexo-log.patch || git apply ../../patches/hexo-theme-dearmsdan-hexo-log.patch
+          git apply --3way ../../patches/hexo-theme-dearmsdan.patch || git apply ../../patches/hexo-theme-dearmsdan.patch
 
       - name: Build
         run: npx hexo clean && npx hexo generate

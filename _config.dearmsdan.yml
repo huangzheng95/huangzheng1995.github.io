@@ -10,14 +10,8 @@ sitedescription: '黄先生的小站 - 云运维、自动化工具实践与安�
 # 侧边栏头像（指向站点内图片）
 dearHead: '/imgs/avatar.jpg'
 
-# 社交按钮（指向本人账号）
-socialbtn:
-  GitHub:
-    - https://github.com/huangzheng95
-    - icon-git
-  email:
-    - mailto:huangzheng1995@foxmail.com
-    - icon-youxiang
+# 社交按钮注意：Hexo 8 合并主题配置时数组是“拼接”而不是替换，
+# 在这里覆盖 socialbtn 不会生效，实际值改在 patches/ 对应的主题补丁里。
 
 # 留言板默认用的是主题作者的 Valine 后端，关闭以免评论写进别人的账号
 valine:

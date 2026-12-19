@@ -1,0 +1,10 @@
+diff --git a/source/resources/_welcome.js b/source/resources/_welcome.js
+index 71b27d2..d5a5888 100644
+--- a/source/resources/_welcome.js
++++ b/source/resources/_welcome.js
+@@ -1,4 +1,4 @@
+-const logger = require('hexo-log')();
++const logger = require('hexo-log').logger();
+ 
+ Function.prototype.getMultiLine = function () {
+ 		var lines = new String(this);

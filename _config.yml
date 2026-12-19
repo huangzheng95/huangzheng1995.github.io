@@ -104,4 +104,5 @@ theme: dearmsdan
 deploy:
   type: git
   repo: git@github.com:huangzheng95/huangzheng1995.github.io.git
-  branch: main
+  # 源码在 main 分支；构建产物发布到 gh-pages，避免部署覆盖源码
+  branch: gh-pages

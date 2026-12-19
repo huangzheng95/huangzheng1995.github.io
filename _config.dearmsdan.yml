@@ -1,0 +1,43 @@
+# dearmsdan 主题覆盖配置
+# 优先级：根目录 _config.dearmsdan.yml  >  themes/dearmsdan/_config.yml
+# 请在此处修改主题配置，不要直接改 themes/dearmsdan/_config.yml，方便后续 git pull 更新主题
+
+# 站点作者（文章未在 front-matter 指定 author 时使用）
+author: '黄先生'
+
+# 导航栏站点标题与副标题
+header:
+  title:
+    name: '黄先生的小站'
+    subtitle: '技术落地创造价值'
+
+# head.ejs 的 meta 信息（该主题读取 theme.head.*，不读站点 _config.yml）
+head:
+  keywords: '云运维,监控,自动化,安全防护,Linux,Windows,网络协议'
+  description: '黄先生的小站 - 云运维、自动化工具实践与安全防护体系的技术笔记'
+  favicon:
+    href: ''
+    type: 'image/png'
+
+# 站点起始时间（用于“已运行 xxx 天”统计），取首篇文章发布日期
+date:
+  s: '2025/10/17 0:0:0'
+
+# 主题自带的评论后端（http://localhost:3030）不可用，关闭评论功能
+comment:
+  enable: false
+  url:
+    link: 'http://localhost:3030'
+    sort: '-1'
+
+# 外链拦截白名单：站点自身域名不被拦截
+linkExternal:
+  enable: true
+  link: "['i-love-you.work','www.i-love-you.work']"
+
+# 页脚版权信息
+footer:
+  info:
+    info1: "<font style='color:#ff8f8f;font-size:100%'>♥</font>"
+    info2: '© 2025-现在 - 黄先生的小站. '
+    info3: '基于 Hexo 框架 - Theme By Dearmsdan v3.0'

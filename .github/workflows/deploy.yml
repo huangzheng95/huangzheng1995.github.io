@@ -1,6 +1,6 @@
 name: Build and Deploy
 
-# 源码在 main 分支；推送 main 即触发构建，产物发布到 gh-pages 分支
+# 源码在 main 分支；推送 main 即触发构建，产物回写到 main（Pages 从 main 提供服务）
 on:
   push:
     branches: [main]
@@ -34,13 +34,36 @@ jobs:
       - name: Apply theme patch (hexo-log v3 compatibility)
         run: |
           cd themes/dearmsdan
-          git apply --3way ../../patches/hexo-theme-dearmsdan-hexo-log.patch ||           git apply ../../patches/hexo-theme-dearmsdan-hexo-log.patch
+          git apply --3way ../../patches/hexo-theme-dearmsdan-hexo-log.patch || git apply ../../patches/hexo-theme-dearmsdan-hexo-log.patch
 
       - name: Build
         run: npx hexo clean && npx hexo generate
 
-      - name: Publish to gh-pages
-        uses: peaceiris/actions-gh-pages@v3
-        with:
-          publish_dir: ./public
-          publish_branch: gh-pages
+      - name: Sync output to repository root
+        run: |
+          cp -R public/. ./
+          touch .nojekyll
+
+      - name: Commit and push to main
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if git diff --cached --quiet; then
+            echo '产物无变化，跳过推送'
+            exit 0
+          fi
+          git commit -m 'build: 站点产物自动更新（CI）'
+          git push origin HEAD:main
+
+      - name: Mirror to gh-pages
+        continue-on-error: true
+        run: |
+          cd public
+          git init -q -b gh-pages
+          git add -A
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -q -m 'ci: mirror site to gh-pages'
+          git push --force "https://x-access-token:$SEcrets_GITHUB_TOKEN@github.com/$Repo_Slug.git" gh-pages:gh-pages
+        env:
+          SEcrets_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          Repo_Slug: ${{ github.repository }}

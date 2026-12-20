@@ -1,0 +1,284 @@
+diff --git a/_config.yml b/_config.yml
+index 3355fe2..edd1681 100644
+--- a/_config.yml
++++ b/_config.yml
+@@ -1,15 +1,160 @@
+-# ParticleX Configuration
+-# https://github.com/theme-particlex/hexo-theme-particlex
+ 
+-# Avatar image
+-avatar: /images/avatar.jpg
++avatar: /Images/themes/avatar.jpg
+ 
+ # Home page background image
+ background:
+-    - /images/background.jpg
++    - /Images/themes/background/background_0099.png
++    - /Images/themes/background/background_0098.png
++    - /Images/themes/background/background_0097.png
++    - /Images/themes/background/background_0096.png
++    - /Images/themes/background/background_0095.png
++    - /Images/themes/background/background_0094.png
++    - /Images/themes/background/background_0093.png
++    - /Images/themes/background/background_0092.png
++    - /Images/themes/background/background_0091.png
++    - /Images/themes/background/background_0090.png
++    - /Images/themes/background/background_009.png
++    - /Images/themes/background/background_0089.png
++    - /Images/themes/background/background_0088.png
++    - /Images/themes/background/background_0087.png
++    - /Images/themes/background/background_0086.png
++    - /Images/themes/background/background_0085.png
++    - /Images/themes/background/background_0084.png
++    - /Images/themes/background/background_0083.png
++    - /Images/themes/background/background_0082.png
++    - /Images/themes/background/background_0081.png
++    - /Images/themes/background/background_0080.png
++    - /Images/themes/background/background_008.png
++    - /Images/themes/background/background_0079.png
++    - /Images/themes/background/background_0078.png
++    - /Images/themes/background/background_0077.png
++    - /Images/themes/background/background_0076.png
++    - /Images/themes/background/background_0075.png
++    - /Images/themes/background/background_0074.png
++    - /Images/themes/background/background_0073.png
++    - /Images/themes/background/background_0072.png
++    - /Images/themes/background/background_0071.png
++    - /Images/themes/background/background_0070.png
++    - /Images/themes/background/background_007.png
++    - /Images/themes/background/background_0069.png
++    - /Images/themes/background/background_0068.png
++    - /Images/themes/background/background_0067.png
++    - /Images/themes/background/background_0066.png
++    - /Images/themes/background/background_0065.png
++    - /Images/themes/background/background_0064.png
++    - /Images/themes/background/background_0063.png
++    - /Images/themes/background/background_0062.png
++    - /Images/themes/background/background_0061.png
++    - /Images/themes/background/background_0060.png
++    - /Images/themes/background/background_006.png
++    - /Images/themes/background/background_0059.png
++    - /Images/themes/background/background_0058.png
++    - /Images/themes/background/background_0057.png
++    - /Images/themes/background/background_0056.png
++    - /Images/themes/background/background_0055.png
++    - /Images/themes/background/background_0054.png
++    - /Images/themes/background/background_0053.png
++    - /Images/themes/background/background_0052.png
++    - /Images/themes/background/background_0051.png
++    - /Images/themes/background/background_0050.png
++    - /Images/themes/background/background_005.png
++    - /Images/themes/background/background_0049.png
++    - /Images/themes/background/background_0048.png
++    - /Images/themes/background/background_0047.png
++    - /Images/themes/background/background_0046.png
++    - /Images/themes/background/background_0045.png
++    - /Images/themes/background/background_0044.png
++    - /Images/themes/background/background_0043.png
++    - /Images/themes/background/background_0042.png
++    - /Images/themes/background/background_0041.png
++    - /Images/themes/background/background_0040.png
++    - /Images/themes/background/background_004.png
++    - /Images/themes/background/background_0039.png
++    - /Images/themes/background/background_0038.png
++    - /Images/themes/background/background_0037.png
++    - /Images/themes/background/background_0036.png
++    - /Images/themes/background/background_0035.png
++    - /Images/themes/background/background_0034.png
++    - /Images/themes/background/background_0033.png
++    - /Images/themes/background/background_0032.png
++    - /Images/themes/background/background_0031.png
++    - /Images/themes/background/background_0030.png
++    - /Images/themes/background/background_003.png
++    - /Images/themes/background/background_0029.png
++    - /Images/themes/background/background_0028.png
++    - /Images/themes/background/background_0027.png
++    - /Images/themes/background/background_0026.png
++    - /Images/themes/background/background_0025.png
++    - /Images/themes/background/background_0024.png
++    - /Images/themes/background/background_0023.png
++    - /Images/themes/background/background_0022.png
++    - /Images/themes/background/background_0021.png
++    - /Images/themes/background/background_0020.png
++    - /Images/themes/background/background_002.png
++    - /Images/themes/background/background_0019.png
++    - /Images/themes/background/background_0018.png
++    - /Images/themes/background/background_0017.png
++    - /Images/themes/background/background_0016.png
++    - /Images/themes/background/background_00150.png
++    - /Images/themes/background/background_0015.png
++    - /Images/themes/background/background_00149.png
++    - /Images/themes/background/background_00148.png
++    - /Images/themes/background/background_00147.png
++    - /Images/themes/background/background_00146.png
++    - /Images/themes/background/background_00145.png
++    - /Images/themes/background/background_00144.png
++    - /Images/themes/background/background_00143.png
++    - /Images/themes/background/background_00142.png
++    - /Images/themes/background/background_00141.png
++    - /Images/themes/background/background_00140.png
++    - /Images/themes/background/background_0014.png
++    - /Images/themes/background/background_00139.png
++    - /Images/themes/background/background_00138.png
++    - /Images/themes/background/background_00137.png
++    - /Images/themes/background/background_00136.png
++    - /Images/themes/background/background_00135.png
++    - /Images/themes/background/background_00134.png
++    - /Images/themes/background/background_00133.png
++    - /Images/themes/background/background_00132.png
++    - /Images/themes/background/background_00131.png
++    - /Images/themes/background/background_00130.png
++    - /Images/themes/background/background_0013.png
++    - /Images/themes/background/background_00129.png
++    - /Images/themes/background/background_00128.png
++    - /Images/themes/background/background_00127.png
++    - /Images/themes/background/background_00126.png
++    - /Images/themes/background/background_00125.png
++    - /Images/themes/background/background_00124.png
++    - /Images/themes/background/background_00123.png
++    - /Images/themes/background/background_00122.png
++    - /Images/themes/background/background_00121.png
++    - /Images/themes/background/background_00120.png
++    - /Images/themes/background/background_0012.png
++    - /Images/themes/background/background_00119.png
++    - /Images/themes/background/background_00118.png
++    - /Images/themes/background/background_00117.png
++    - /Images/themes/background/background_00116.png
++    - /Images/themes/background/background_00115.png
++    - /Images/themes/background/background_00114.png
++    - /Images/themes/background/background_00113.png
++    - /Images/themes/background/background_00112.png
++    - /Images/themes/background/background_00111.png
++    - /Images/themes/background/background_00110.png
++    - /Images/themes/background/background_0011.png
++    - /Images/themes/background/background_00109.png
++    - /Images/themes/background/background_00108.png
++    - /Images/themes/background/background_00107.png
++    - /Images/themes/background/background_00106.png
++    - /Images/themes/background/background_00105.png
++    - /Images/themes/background/background_00104.png
++    - /Images/themes/background/background_00103.png
++    - /Images/themes/background/background_00102.png
++    - /Images/themes/background/background_00101.png
++    - /Images/themes/background/background_00100.png
++    - /Images/themes/background/background_0010.png
++    - /Images/themes/background/background_001.jpg
+ 
+-# Loading image
+-loading: /images/loading.gif
++loading: /Images/themes/loading.gif
+ 
+ # Optional colors for category and tag
+ colors:
+@@ -19,28 +164,26 @@ colors:
+     - "#00a596"
+     - "#ff7d73"
+ 
+-# ParticleX theme icon is adopts the Font Awesome 6
+-# https://fontawesome.com
+ 
+ # Main menu navigation
+ menu:
+-    Home:
++    主页:
+         name: house
+         theme: solid
+         link: /
+-    About:
++    关于:
+         name: id-card
+         theme: solid
+         link: /about
+-    Archives:
++    归档:
+         name: box-archive
+         theme: solid
+         link: /archives
+-    Categories:
++    分类:
+         name: bookmark
+         theme: solid
+         link: /categories
+-    Tags:
++    标签:
+         name: tags
+         theme: solid
+         link: /tags
+@@ -48,16 +191,16 @@ menu:
+ # Side info card
+ card:
+     enable: true
+-    description: |
++    description:
+         Description
+         ...
+     iconLinks:
+     friendLinks:
+-        Argvchs: https://argvchs.github.io
++        Argvchs: https://i-love-you.work
+ 
+ # Footer info
+ footer:
+-    since: 2022
++    since: 2025
+     # Customize the server domain name ICP
+     ICP:
+         enable: false
+diff --git a/layout/footer.ejs b/layout/footer.ejs
+index 5fa7155..e005fd8 100644
+--- a/layout/footer.ejs
++++ b/layout/footer.ejs
+@@ -1,26 +1,28 @@
+ <footer id="footer">
+     <div id="footer-wrap">
+         <div>
+-            &copy;
+-            <%= theme.footer.since %> - <%= date(Date.now(), "YYYY") %> <%= config.title %>
++            &copy; 2025 - 2025 HZ的小站
+             <span id="footer-icon">
+                 <i class="fa-solid fa-font-awesome fa-fw"></i>
+             </span>
+-            &commat;<%= config.author %>
+-        </div>
+-        <div>
+-            Based on the <a href="https://hexo.io">Hexo Engine</a> &amp;
+-            <a href="https://github.com/theme-particlex/hexo-theme-particlex">ParticleX Theme</a>
++            @hz1995
+         </div>
+         <% if (theme.footer.ICP.enable) { %>
+-        <div>
+-            备案号：
+-            <% if (theme.footer.ICP.link) { %>
+-            <a href="<%- url_for(theme.footer.ICP.link) %>"><%= theme.footer.ICP.code %></a>
+-            <% } else { %>
+-            <%= theme.footer.ICP.code %>
++            <div>
++                备案号：
++                <% if (theme.footer.ICP.link) { %>
++                    <a href="<%- url_for(theme.footer.ICP.link) %>">
++                        <%= theme.footer.ICP.code %>
++                    </a>
++                    <% } else { %>
++                        <%= theme.footer.ICP.code %>
++                            <% } %>
++            </div>
+             <% } %>
+-        </div>
+-        <% } %>
+     </div>
+-</footer>
++    <!-- 引入核心库 -->
++    <script src="https://cdn.jsdelivr.net/npm/highlight.js@11.7.0/lib/highlight.min.js"></script>
++    <!-- 引入 Bash/Shell 语言支持（解决 language-shell 错误） -->
++    <script src="https://cdn.jsdelivr.net/npm/highlight.js@11.7.0/lib/languages/bash.min.js"></script>
++    <!-- 纯文本（plaintext）通常无需额外引入，核心已支持 -->
++</footer>
+\ No newline at end of file
+diff --git a/source/images/avatar.jpg b/source/images/avatar.jpg
+deleted file mode 100644
+index b02cefd..0000000
+Binary files a/source/images/avatar.jpg and /dev/null differ
+diff --git a/source/images/background.jpg b/source/images/background.jpg
+deleted file mode 100644
+index 484b605..0000000
+Binary files a/source/images/background.jpg and /dev/null differ

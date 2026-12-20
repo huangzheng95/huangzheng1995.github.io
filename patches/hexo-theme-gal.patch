@@ -1,0 +1,154 @@
+diff --git a/_config.yml b/_config.yml
+index ce21a3d..f69ae9f 100644
+--- a/_config.yml
++++ b/_config.yml
+@@ -1,7 +1,7 @@
+ # use_logo如果为true, 需要在logo_image设置路径
+ use_logo: false
+ logo_image:  # 使用路径, 填写文件名即可(比如, logo_image: logo.png 指向 source/imgs/logo.png)
+-navbar_text: # 如果没有Logo, 则设置为false, 并且设置navbar_text(否则默认为站点标题, 最好进行设置)
++navbar_text: 黄先生的小站 # 如果没有Logo, 则设置为false, 并且设置navbar_text(否则默认为站点标题, 最好进行设置)
+ 
+ # 必填, 设定小型设备展示背景图, 指向source/imgs, 比如xs_bg_image: bg.png -> source/imgs/bg.png
+ xs_bg_image: xsbg.gif
+@@ -16,32 +16,16 @@ programmer_mode: false
+ 
+ # 导航菜单
+ menu:
+-  # index
+   - title: 首页
+-    # 参照font-awesome官网的icon, 取后面一段(比如用fa-star这个图标, 那么这里的icon就填star)
+-    icon: home
+     url: /
+-  # archives
+   - title: 归档
+-    icon: archive
+-    url: archives
+-  # categories
++    url: /archives
+   - title: 分类
+-    icon: list
+-    url: categories
+-    dropdown: 3 #dropdown为下拉菜单出现的项目最大数目(只限于tags和categorys)
+-    # 如果不想显示下拉菜单, 则不要填写, 即dropdown:
+-    # 具体效果可以看https://myau.moe
+-  # tags
+-  - title: 标签
+-    icon: tags
+-    url: tags
+-    dropdown: 3
+-  # about, 这个实际上是自定义page, 后面的自定义page参照about样式
++    url: /categories
+   - title: 关于我
+-    icon: user
+-    url: about
+-
++    url: /about
++  - title: 其他
++    url: /page/love-you/
+ # 每篇文章的preview默认图片
+ # 必填项(除非你每篇文章的front-matter都设置了preview属性)
+ # 填写: 可以放多张图, 将随机抽取作为默认的preview图片
+@@ -52,6 +36,12 @@ default_preview:
+   - preview2.jpg
+   - preview3.jpg
+   - preview4.jpg
++  - preview5.jpg
++  - preview6.jpg
++  - preview7.jpg
++  - preview8.jpg
++  - preview9.jpg
++  - preview10.jpg
+ 
+ # 侧边栏
+ sidebar:
+@@ -60,8 +50,8 @@ sidebar:
+   recent_posts: true      # 最新文章, 默认开启
+   random_posts: true      # 随机文章, 默认开启
+   tags: true              # 热门标签, 默认开启
+-  friend_links: true      # 友情链接, 默认开启
+-  links: true             # 个人链接, 默认开启
++  friend_links: false      # 友情链接, 默认开启
++  links: false             # 个人链接, 默认开启
+ 
+ # 友情链接配置, 要先开启上面的friend_links
+ friend_links:
+@@ -87,7 +77,7 @@ links:
+ # 如果使用了公告, 那么公告内容需要自己去配置
+ # 在主题下的layout/_partial/issue.ejs进行内容修改
+ # 如果不用公告, 请设置此项为false
+-use_issue: true
++use_issue: false
+ 
+ # 指定代码高亮风格
+ # 目前支持以下选择
+@@ -110,8 +100,8 @@ slide_background:
+ 
+   # use_url: false情况下, 采用本地博客图片路径, 下面三个参数组合指向: source/imgs/slide/background(1~6).jpg
+   prefix: slide/background
+-  ext: jpg
+-  max_count: 6
++  ext: png
++  max_count: 168
+ 
+ 
+ # 是否开启欧尼酱功能
+@@ -123,8 +113,8 @@ oni_setting:
+     url: archives
+   - title: 关于
+     url: about
+-  - title: 留言板
+-    url: message
++  - title: 独立页面
++    url: standalone
+ # 欧尼酱选项图片(可以自己替换, 最好是100 * 100像素的图片)
+ # 图片为默认的 source/imgs/oni/oni(1~6).jpg
+ # 如果自己替换了不同后缀的图片, 需要在 source/css/_common.css中修改(直接ctrl + F搜oni)
+diff --git a/layout/_partial/footer.ejs b/layout/_partial/footer.ejs
+index a89b809..6a3fea1 100644
+--- a/layout/_partial/footer.ejs
++++ b/layout/_partial/footer.ejs
+@@ -1,6 +1,6 @@
+ <footer id="gal-footer">
+     <div class="container">
+-        Copyright © 2018 <%= config.author ? config.author : '' %> Powered by <a href="https://hexo.io/" target="_blank">Hexo</a>.&nbsp;Theme by <a href="https://github.com/ZEROKISEKI" target="_blank">AONOSORA</a>
++        Copyright © 2018 <%= config.author ? config.author : '' %>
+     </div>
+ </footer>
+ 
+diff --git a/source/imgs/preview/preview1.jpg b/source/imgs/preview/preview1.jpg
+index 3848b5c..2abe1f2 100644
+Binary files a/source/imgs/preview/preview1.jpg and b/source/imgs/preview/preview1.jpg differ
+diff --git a/source/imgs/preview/preview2.jpg b/source/imgs/preview/preview2.jpg
+index 93c6c39..7a0cb59 100644
+Binary files a/source/imgs/preview/preview2.jpg and b/source/imgs/preview/preview2.jpg differ
+diff --git a/source/imgs/preview/preview3.jpg b/source/imgs/preview/preview3.jpg
+index be7f639..e66851d 100644
+Binary files a/source/imgs/preview/preview3.jpg and b/source/imgs/preview/preview3.jpg differ
+diff --git a/source/imgs/preview/preview4.jpg b/source/imgs/preview/preview4.jpg
+index 1e7df40..58a8d42 100644
+Binary files a/source/imgs/preview/preview4.jpg and b/source/imgs/preview/preview4.jpg differ
+diff --git a/source/imgs/slide/background1.jpg b/source/imgs/slide/background1.jpg
+deleted file mode 100644
+index 2abe1f2..0000000
+Binary files a/source/imgs/slide/background1.jpg and /dev/null differ
+diff --git a/source/imgs/slide/background2.jpg b/source/imgs/slide/background2.jpg
+deleted file mode 100644
+index 7a0cb59..0000000
+Binary files a/source/imgs/slide/background2.jpg and /dev/null differ
+diff --git a/source/imgs/slide/background3.jpg b/source/imgs/slide/background3.jpg
+deleted file mode 100644
+index e66851d..0000000
+Binary files a/source/imgs/slide/background3.jpg and /dev/null differ
+diff --git a/source/imgs/slide/background4.jpg b/source/imgs/slide/background4.jpg
+deleted file mode 100644
+index 58a8d42..0000000
+Binary files a/source/imgs/slide/background4.jpg and /dev/null differ
+diff --git a/source/imgs/slide/background5.jpg b/source/imgs/slide/background5.jpg
+deleted file mode 100644
+index e2aad98..0000000
+Binary files a/source/imgs/slide/background5.jpg and /dev/null differ
+diff --git a/source/imgs/slide/background6.jpg b/source/imgs/slide/background6.jpg
+deleted file mode 100644
+index 0f5250a..0000000
+Binary files a/source/imgs/slide/background6.jpg and /dev/null differ

@@ -1,9 +1,12 @@
 [submodule "themes/gal"]
 	url = https://github.com/ZEROKISEKI/hexo-theme-gal.git
 	path = themes/gal
+	ignore = dirty
 [submodule "themes/particlex"]
 	url = https://github.com/theme-particlex/hexo-theme-particlex.git
 	path = themes/particlex
+	ignore = dirty
 [submodule "themes/dearmsdan"]
 	url = https://github.com/hearxs/hexo-theme-dearmsdan.git
 	path = themes/dearmsdan
+	ignore = dirty
